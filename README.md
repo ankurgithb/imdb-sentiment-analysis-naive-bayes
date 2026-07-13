@@ -6,7 +6,7 @@ Overview
 
 This project demonstrates the complete workflow of text classification, including data preprocessing, feature extraction, model training, and performance evaluation. The models are trained on the IMDB movie review dataset and compared based on their prediction accuracy.
 
-Features
+Features:-
 
 * Text preprocessing
     * HTML tag removal
